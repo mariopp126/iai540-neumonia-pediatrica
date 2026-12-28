@@ -1,0 +1,50 @@
+{
+  "health_status": 200,
+  "architecture": "efficientnetb0",
+  "model_version": "efficientnetb0_stage2_best.onnx",
+  "clinical_threshold": 0.36,
+  "n_test": 624,
+  "n_agree": 620,
+  "n_disagree": 4,
+  "agreement_pct": 99.36,
+  "mean_abs_diff": 0.0024,
+  "max_abs_diff": 0.063181,
+  "disagree_samples": [
+    {
+      "filename": "IM-0010-0001.jpeg",
+      "true_label": "NORMAL",
+      "csv_prob": 0.367582,
+      "api_prob": 0.3339,
+      "abs_diff": 0.033682,
+      "csv_pred": 1,
+      "api_pred": 0
+    },
+    {
+      "filename": "IM-0017-0001.jpeg",
+      "true_label": "NORMAL",
+      "csv_prob": 0.379817,
+      "api_prob": 0.3485,
+      "abs_diff": 0.031317,
+      "csv_pred": 1,
+      "api_pred": 0
+    },
+    {
+      "filename": "NORMAL2-IM-0052-0001.jpeg",
+      "true_label": "NORMAL",
+      "csv_prob": 0.413681,
+      "api_prob": 0.3505,
+      "abs_diff": 0.063181,
+      "csv_pred": 1,
+      "api_pred": 0
+    },
+    {
+      "filename": "NORMAL2-IM-0316-0001.jpeg",
+      "true_label": "NORMAL",
+      "csv_prob": 0.386419,
+      "api_prob": 0.357,
+      "abs_diff": 0.029419,
+      "csv_pred": 1,
+      "api_pred": 0
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "architecture": "efficientnetb0",
+  "lime_num_samples": 1000,
+  "lime_num_features": 8,
+  "slic_n_segments": 60,
+  "seed": 42,
+  "correct_cases": [
+    {
+      "case_tag": "TP (BACTERIA)",
+      "filename": "person100_bacteria_479.jpeg",
+      "true_subtype": "BACTERIA",
+      "prob_pneumonia": 1.0,
+      "spatial_audit": {
+        "positive_pixels": 7715,
+        "border_pct": 55.35,
+        "center_pct": 44.65
+      }
+    },
+    {
+      "case_tag": "TP (VIRUS)",
+      "filename": "person1613_virus_2799.jpeg",
+      "true_subtype": "VIRUS",
+      "prob_pneumonia": 1.0,
+      "spatial_audit": {
+        "positive_pixels": 8288,
+        "border_pct": 41.92,
+        "center_pct": 58.08
+      }
+    },
+    {
+      "case_tag": "TN (NORMAL)",
+      "filename": "NORMAL2-IM-0033-0001.jpeg",
+      "true_subtype": "NORMAL",
+      "prob_pneumonia": 7.2e-05,
+      "spatial_audit": {
+        "positive_pixels": 7249,
+        "border_pct": 58.21,
+        "center_pct": 41.79
+      }
+    },
+    {
+      "case_tag": "TN (NORMAL)",
+      "filename": "NORMAL2-IM-0060-0001.jpeg",
+      "true_subtype": "NORMAL",
+      "prob_pneumonia": 8.1e-05,
+      "spatial_audit": {
+        "positive_pixels": 6537,
+        "border_pct": 59.49,
+        "center_pct": 40.51
+      }
+    }
+  ],
+  "error_cases": [
+    {
+      "case_tag": "FN (CRÍTICO)",
+      "filename": "person173_bacteria_831.jpeg",
+      "true_subtype": "BACTERIA",
+      "prob_pneumonia": 0.138534,
+      "spatial_audit": {
+        "positive_pixels": 6458,
+        "border_pct": 91.39,
+        "center_pct": 8.61
+      }
+    },
+    {
+      "case_tag": "FN (CRÍTICO)",
+      "filename": "person108_bacteria_511.jpeg",
+      "true_subtype": "BACTERIA",
+      "prob_pneumonia": 0.158986,
+      "spatial_audit": {
+        "positive_pixels": 6394,
+        "border_pct": 71.0,
+        "center_pct": 29.0
+      }
+    },
+    {
+      "case_tag": "FP (NORMAL)",
+      "filename": "NORMAL2-IM-0256-0001.jpeg",
+      "true_subtype": "NORMAL",
+      "prob_pneumonia": 1.0,
+      "spatial_audit": {
+        "positive_pixels": 7839,
+        "border_pct": 47.98,
+        "center_pct": 52.02
+      }
+    },
+    {
+      "case_tag": "FP (NORMAL)",
+      "filename": "IM-0022-0001.jpeg",
+      "true_subtype": "NORMAL",
+      "prob_pneumonia": 0.999998,
+      "spatial_audit": {
+        "positive_pixels": 8541,
+        "border_pct": 35.7,
+        "center_pct": 64.3
+      }
+    }
+  ]
+}

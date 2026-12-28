@@ -1,0 +1,48 @@
+{
+  "winner_arch": "efficientnetb0",
+  "clinical_threshold": 0.36,
+  "export_info": {
+    "keras_path": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\efficientnetb0_stage2_best.keras",
+    "onnx_path": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\efficientnetb0_stage2_best.onnx",
+    "opset": 17,
+    "export_method": "from_keras",
+    "keras_size_mb": 41.38,
+    "onnx_size_mb": 16.0,
+    "total_params": 4218788
+  },
+  "models_size_mb": {
+    "densenet121": 50.39,
+    "efficientnetb0": 41.38,
+    "efficientnetb0_onnx": 16.0
+  },
+  "parity_and_latency": {
+    "n_parity_samples": 120,
+    "max_abs_diff": 3.13e-05,
+    "mean_abs_diff": 2.01e-06,
+    "label_agreement_pct": 100.0,
+    "keras_cpu_latency": {
+      "mean_ms": 282.36,
+      "p95_ms": 309.67,
+      "std_ms": 14.67
+    },
+    "onnx_cpu_latency": {
+      "mean_ms": 9.68,
+      "p95_ms": 13.62,
+      "std_ms": 2.07
+    },
+    "speedup_onnx_vs_keras": 29.18,
+    "energy_estimate_keras_1k": {
+      "kwh_per_1000_imgs": 0.002745,
+      "co2_g_per_1000_imgs": 1.3039
+    },
+    "energy_estimate_onnx_1k": {
+      "kwh_per_1000_imgs": 9.4e-05,
+      "co2_g_per_1000_imgs": 0.0447
+    }
+  },
+  "energy_assumptions": {
+    "cpu_tdp_watts": 28.0,
+    "pue": 1.25,
+    "grid_co2_g_per_kwh": 475.0
+  }
+}

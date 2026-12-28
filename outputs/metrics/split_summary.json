@@ -1,0 +1,46 @@
+{
+  "seed": 42,
+  "val_ratio_target": 0.15,
+  "counts_by_split": {
+    "test": {
+      "NORMAL": 234,
+      "PNEUMONIA": 390
+    },
+    "train": {
+      "NORMAL": 1146,
+      "PNEUMONIA": 3296
+    },
+    "val": {
+      "NORMAL": 203,
+      "PNEUMONIA": 587
+    }
+  },
+  "subtypes_by_split": {
+    "test": {
+      "BACTERIA": 242,
+      "NORMAL": 234,
+      "VIRUS": 148
+    },
+    "train": {
+      "BACTERIA": 2156,
+      "NORMAL": 1146,
+      "VIRUS": 1140
+    },
+    "val": {
+      "BACTERIA": 382,
+      "NORMAL": 203,
+      "VIRUS": 205
+    }
+  },
+  "pneumonia_train_unique_patients": 1395,
+  "pneumonia_val_unique_patients": 247,
+  "pneumonia_patient_overlap_train_val": 0,
+  "md5_overlap_train_val": 0,
+  "md5_overlap_train_test": 0,
+  "md5_overlap_val_test": 0,
+  "class_weights_balanced": {
+    "0": 1.938045,
+    "1": 0.673847
+  },
+  "manifest_path": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\metrics\\split_manifest.csv"
+}

@@ -1,0 +1,18 @@
+# Dataset y entornos locales
+data/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Checkpoints pesados (.keras); se conserva el modelo interoperable ONNX (16 MB)
+outputs/models/*.keras
+
+# Archivos temporales de Office y sistema
+informe/~$*
+.DS_Store
+Thumbs.db
+
+# Credenciales y secretos
+.env
+kaggle.json

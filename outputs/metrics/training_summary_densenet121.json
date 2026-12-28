@@ -1,0 +1,49 @@
+{
+  "architecture": "densenet121",
+  "has_gpu": false,
+  "batch_size": 16,
+  "stage1": {
+    "epochs_run": 5,
+    "best_epoch": 5,
+    "best_val_auc": 0.995347,
+    "best_val_loss": 0.118591,
+    "training_seconds": 1162.09,
+    "params": {
+      "total_params": 7172929,
+      "trainable_params": 133377,
+      "non_trainable_params": 7039552
+    },
+    "checkpoint": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\densenet121_stage1_best.keras",
+    "history_csv": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\logs\\densenet121_stage1_history.csv"
+  },
+  "stage2": {
+    "epochs_run": 4,
+    "best_epoch": 1,
+    "best_val_auc": 0.995934,
+    "best_val_loss": 0.095673,
+    "training_seconds": 1007.8,
+    "params": {
+      "total_params": 7172929,
+      "trainable_params": 2824449,
+      "non_trainable_params": 4348480
+    },
+    "unfreeze_info": {
+      "base_layers_total": 427,
+      "cutoff_index": 307,
+      "base_layers_frozen": 341,
+      "base_layers_unfrozen": 86,
+      "bn_layers_kept_frozen": 121
+    },
+    "checkpoint": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\densenet121_stage2_best.keras",
+    "history_csv": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\logs\\densenet121_stage2_history.csv"
+  },
+  "total_training_seconds": 2169.89,
+  "estimated_training_energy_kwh": 0.021096,
+  "estimated_training_co2_g": 10.021,
+  "energy_assumptions": {
+    "tdp_watts_assumed": 28.0,
+    "pue_assumed": 1.25,
+    "grid_co2_g_per_kwh_assumed": 475.0,
+    "note": "Estimación analítica basada en TDP nominal; no es medición directa por hardware."
+  }
+}

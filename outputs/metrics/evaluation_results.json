@@ -1,0 +1,525 @@
+{
+  "models": {
+    "densenet121": {
+      "stage1": {
+        "checkpoint": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\densenet121_stage1_best.keras",
+        "model_size_mb": 29.85,
+        "thresholds_from_val": {
+          "standard": 0.5,
+          "youden": 0.2457,
+          "clinical_screening": 0.306,
+          "target_sensitivity_val": 0.96
+        },
+        "test_metrics_standard": {
+          "threshold": 0.5,
+          "n": 624,
+          "tn": 178,
+          "fp": 56,
+          "fn": 9,
+          "tp": 381,
+          "accuracy": 0.8958,
+          "precision_pneumonia": 0.8719,
+          "precision_macro": 0.9119,
+          "recall_sensitivity": 0.9769,
+          "specificity": 0.7607,
+          "f1_pneumonia": 0.9214,
+          "f1_macro": 0.8835,
+          "roc_auc": 0.9681,
+          "pr_auc": 0.9791,
+          "log_loss": 0.3098,
+          "brier_score": 0.0791,
+          "fn_per_100": 1.44,
+          "fp_per_100": 8.97,
+          "fn_per_1000": 14.4,
+          "fp_per_1000": 89.7
+        },
+        "test_metrics_youden": {
+          "threshold": 0.2457,
+          "n": 624,
+          "tn": 158,
+          "fp": 76,
+          "fn": 4,
+          "tp": 386,
+          "accuracy": 0.8718,
+          "precision_pneumonia": 0.8355,
+          "precision_macro": 0.9054,
+          "recall_sensitivity": 0.9897,
+          "specificity": 0.6752,
+          "f1_pneumonia": 0.9061,
+          "f1_macro": 0.852,
+          "roc_auc": 0.9681,
+          "pr_auc": 0.9791,
+          "log_loss": 0.3098,
+          "brier_score": 0.0791,
+          "fn_per_100": 0.64,
+          "fp_per_100": 12.18,
+          "fn_per_1000": 6.4,
+          "fp_per_1000": 121.8
+        },
+        "test_metrics_clinical": {
+          "threshold": 0.306,
+          "n": 624,
+          "tn": 165,
+          "fp": 69,
+          "fn": 4,
+          "tp": 386,
+          "accuracy": 0.883,
+          "precision_pneumonia": 0.8484,
+          "precision_macro": 0.9123,
+          "recall_sensitivity": 0.9897,
+          "specificity": 0.7051,
+          "f1_pneumonia": 0.9136,
+          "f1_macro": 0.8662,
+          "roc_auc": 0.9681,
+          "pr_auc": 0.9791,
+          "log_loss": 0.3098,
+          "brier_score": 0.0791,
+          "fn_per_100": 0.64,
+          "fp_per_100": 11.06,
+          "fn_per_1000": 6.4,
+          "fp_per_1000": 110.6
+        },
+        "bootstrap_ci_95_standard": {
+          "roc_auc": {
+            "mean": 0.9681,
+            "ci_low": 0.9546,
+            "ci_high": 0.9795
+          },
+          "recall_sensitivity": {
+            "mean": 0.977,
+            "ci_low": 0.959,
+            "ci_high": 0.9897
+          },
+          "specificity": {
+            "mean": 0.7611,
+            "ci_low": 0.7051,
+            "ci_high": 0.812
+          },
+          "f1_macro": {
+            "mean": 0.8836,
+            "ci_low": 0.8567,
+            "ci_high": 0.9107
+          }
+        },
+        "bootstrap_ci_95_clinical": {
+          "roc_auc": {
+            "mean": 0.9681,
+            "ci_low": 0.9546,
+            "ci_high": 0.9795
+          },
+          "recall_sensitivity": {
+            "mean": 0.9897,
+            "ci_low": 0.9795,
+            "ci_high": 0.9974
+          },
+          "specificity": {
+            "mean": 0.7057,
+            "ci_low": 0.6496,
+            "ci_high": 0.7607
+          },
+          "f1_macro": {
+            "mean": 0.8663,
+            "ci_low": 0.8384,
+            "ci_high": 0.8935
+          }
+        }
+      },
+      "stage2": {
+        "checkpoint": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\densenet121_stage2_best.keras",
+        "model_size_mb": 50.39,
+        "thresholds_from_val": {
+          "standard": 0.5,
+          "youden": 0.2892,
+          "clinical_screening": 0.39,
+          "target_sensitivity_val": 0.96
+        },
+        "test_metrics_standard": {
+          "threshold": 0.5,
+          "n": 624,
+          "tn": 166,
+          "fp": 68,
+          "fn": 6,
+          "tp": 384,
+          "accuracy": 0.8814,
+          "precision_pneumonia": 0.8496,
+          "precision_macro": 0.9073,
+          "recall_sensitivity": 0.9846,
+          "specificity": 0.7094,
+          "f1_pneumonia": 0.9121,
+          "f1_macro": 0.8649,
+          "roc_auc": 0.9692,
+          "pr_auc": 0.9795,
+          "log_loss": 0.3603,
+          "brier_score": 0.0908,
+          "fn_per_100": 0.96,
+          "fp_per_100": 10.9,
+          "fn_per_1000": 9.6,
+          "fp_per_1000": 109.0
+        },
+        "test_metrics_youden": {
+          "threshold": 0.2892,
+          "n": 624,
+          "tn": 152,
+          "fp": 82,
+          "fn": 4,
+          "tp": 386,
+          "accuracy": 0.8622,
+          "precision_pneumonia": 0.8248,
+          "precision_macro": 0.8996,
+          "recall_sensitivity": 0.9897,
+          "specificity": 0.6496,
+          "f1_pneumonia": 0.8998,
+          "f1_macro": 0.8396,
+          "roc_auc": 0.9692,
+          "pr_auc": 0.9795,
+          "log_loss": 0.3603,
+          "brier_score": 0.0908,
+          "fn_per_100": 0.64,
+          "fp_per_100": 13.14,
+          "fn_per_1000": 6.4,
+          "fp_per_1000": 131.4
+        },
+        "test_metrics_clinical": {
+          "threshold": 0.39,
+          "n": 624,
+          "tn": 160,
+          "fp": 74,
+          "fn": 4,
+          "tp": 386,
+          "accuracy": 0.875,
+          "precision_pneumonia": 0.8391,
+          "precision_macro": 0.9074,
+          "recall_sensitivity": 0.9897,
+          "specificity": 0.6838,
+          "f1_pneumonia": 0.9082,
+          "f1_macro": 0.8561,
+          "roc_auc": 0.9692,
+          "pr_auc": 0.9795,
+          "log_loss": 0.3603,
+          "brier_score": 0.0908,
+          "fn_per_100": 0.64,
+          "fp_per_100": 11.86,
+          "fn_per_1000": 6.4,
+          "fp_per_1000": 118.6
+        },
+        "bootstrap_ci_95_standard": {
+          "roc_auc": {
+            "mean": 0.9692,
+            "ci_low": 0.9559,
+            "ci_high": 0.9808
+          },
+          "recall_sensitivity": {
+            "mean": 0.9848,
+            "ci_low": 0.9718,
+            "ci_high": 0.9949
+          },
+          "specificity": {
+            "mean": 0.7102,
+            "ci_low": 0.6538,
+            "ci_high": 0.7692
+          },
+          "f1_macro": {
+            "mean": 0.8652,
+            "ci_low": 0.8368,
+            "ci_high": 0.8935
+          }
+        },
+        "bootstrap_ci_95_clinical": {
+          "roc_auc": {
+            "mean": 0.9692,
+            "ci_low": 0.9559,
+            "ci_high": 0.9808
+          },
+          "recall_sensitivity": {
+            "mean": 0.9897,
+            "ci_low": 0.9795,
+            "ci_high": 0.9974
+          },
+          "specificity": {
+            "mean": 0.6845,
+            "ci_low": 0.6282,
+            "ci_high": 0.7394
+          },
+          "f1_macro": {
+            "mean": 0.8563,
+            "ci_low": 0.8268,
+            "ci_high": 0.8854
+          }
+        }
+      }
+    },
+    "efficientnetb0": {
+      "stage1": {
+        "checkpoint": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\efficientnetb0_stage1_best.keras",
+        "model_size_mb": 18.19,
+        "thresholds_from_val": {
+          "standard": 0.5,
+          "youden": 0.1167,
+          "clinical_screening": 0.116,
+          "target_sensitivity_val": 0.96
+        },
+        "test_metrics_standard": {
+          "threshold": 0.5,
+          "n": 624,
+          "tn": 188,
+          "fp": 46,
+          "fn": 19,
+          "tp": 371,
+          "accuracy": 0.8958,
+          "precision_pneumonia": 0.8897,
+          "precision_macro": 0.899,
+          "recall_sensitivity": 0.9513,
+          "specificity": 0.8034,
+          "f1_pneumonia": 0.9195,
+          "f1_macro": 0.886,
+          "roc_auc": 0.9664,
+          "pr_auc": 0.9795,
+          "log_loss": 0.3102,
+          "brier_score": 0.0804,
+          "fn_per_100": 3.04,
+          "fp_per_100": 7.37,
+          "fn_per_1000": 30.4,
+          "fp_per_1000": 73.7
+        },
+        "test_metrics_youden": {
+          "threshold": 0.1167,
+          "n": 624,
+          "tn": 143,
+          "fp": 91,
+          "fn": 7,
+          "tp": 383,
+          "accuracy": 0.8429,
+          "precision_pneumonia": 0.808,
+          "precision_macro": 0.8807,
+          "recall_sensitivity": 0.9821,
+          "specificity": 0.6111,
+          "f1_pneumonia": 0.8866,
+          "f1_macro": 0.8157,
+          "roc_auc": 0.9664,
+          "pr_auc": 0.9795,
+          "log_loss": 0.3102,
+          "brier_score": 0.0804,
+          "fn_per_100": 1.12,
+          "fp_per_100": 14.58,
+          "fn_per_1000": 11.2,
+          "fp_per_1000": 145.8
+        },
+        "test_metrics_clinical": {
+          "threshold": 0.116,
+          "n": 624,
+          "tn": 143,
+          "fp": 91,
+          "fn": 7,
+          "tp": 383,
+          "accuracy": 0.8429,
+          "precision_pneumonia": 0.808,
+          "precision_macro": 0.8807,
+          "recall_sensitivity": 0.9821,
+          "specificity": 0.6111,
+          "f1_pneumonia": 0.8866,
+          "f1_macro": 0.8157,
+          "roc_auc": 0.9664,
+          "pr_auc": 0.9795,
+          "log_loss": 0.3102,
+          "brier_score": 0.0804,
+          "fn_per_100": 1.12,
+          "fp_per_100": 14.58,
+          "fn_per_1000": 11.2,
+          "fp_per_1000": 145.8
+        },
+        "bootstrap_ci_95_standard": {
+          "roc_auc": {
+            "mean": 0.9665,
+            "ci_low": 0.9536,
+            "ci_high": 0.9778
+          },
+          "recall_sensitivity": {
+            "mean": 0.9518,
+            "ci_low": 0.9282,
+            "ci_high": 0.9718
+          },
+          "specificity": {
+            "mean": 0.8025,
+            "ci_low": 0.752,
+            "ci_high": 0.8504
+          },
+          "f1_macro": {
+            "mean": 0.8859,
+            "ci_low": 0.8587,
+            "ci_high": 0.9126
+          }
+        },
+        "bootstrap_ci_95_clinical": {
+          "roc_auc": {
+            "mean": 0.9665,
+            "ci_low": 0.9536,
+            "ci_high": 0.9778
+          },
+          "recall_sensitivity": {
+            "mean": 0.9822,
+            "ci_low": 0.9667,
+            "ci_high": 0.9949
+          },
+          "specificity": {
+            "mean": 0.6118,
+            "ci_low": 0.547,
+            "ci_high": 0.6709
+          },
+          "f1_macro": {
+            "mean": 0.8159,
+            "ci_low": 0.7821,
+            "ci_high": 0.8467
+          }
+        }
+      },
+      "stage2": {
+        "checkpoint": "G:\\My Drive\\Master Inteligencia Artificial\\Deep Learning Applied to Complex Problem Solving (IAI 540)\\proyecto_iai540_neumonia\\outputs\\models\\efficientnetb0_stage2_best.keras",
+        "model_size_mb": 41.38,
+        "thresholds_from_val": {
+          "standard": 0.5,
+          "youden": 0.2627,
+          "clinical_screening": 0.36,
+          "target_sensitivity_val": 0.96
+        },
+        "test_metrics_standard": {
+          "threshold": 0.5,
+          "n": 624,
+          "tn": 170,
+          "fp": 64,
+          "fn": 5,
+          "tp": 385,
+          "accuracy": 0.8894,
+          "precision_pneumonia": 0.8575,
+          "precision_macro": 0.9144,
+          "recall_sensitivity": 0.9872,
+          "specificity": 0.7265,
+          "f1_pneumonia": 0.9178,
+          "f1_macro": 0.8745,
+          "roc_auc": 0.9721,
+          "pr_auc": 0.9828,
+          "log_loss": 0.3974,
+          "brier_score": 0.0929,
+          "fn_per_100": 0.8,
+          "fp_per_100": 10.26,
+          "fn_per_1000": 8.0,
+          "fp_per_1000": 102.6
+        },
+        "test_metrics_youden": {
+          "threshold": 0.2627,
+          "n": 624,
+          "tn": 149,
+          "fp": 85,
+          "fn": 4,
+          "tp": 386,
+          "accuracy": 0.8574,
+          "precision_pneumonia": 0.8195,
+          "precision_macro": 0.8967,
+          "recall_sensitivity": 0.9897,
+          "specificity": 0.6368,
+          "f1_pneumonia": 0.8966,
+          "f1_macro": 0.8333,
+          "roc_auc": 0.9721,
+          "pr_auc": 0.9828,
+          "log_loss": 0.3974,
+          "brier_score": 0.0929,
+          "fn_per_100": 0.64,
+          "fp_per_100": 13.62,
+          "fn_per_1000": 6.4,
+          "fp_per_1000": 136.2
+        },
+        "test_metrics_clinical": {
+          "threshold": 0.36,
+          "n": 624,
+          "tn": 161,
+          "fp": 73,
+          "fn": 4,
+          "tp": 386,
+          "accuracy": 0.8766,
+          "precision_pneumonia": 0.841,
+          "precision_macro": 0.9084,
+          "recall_sensitivity": 0.9897,
+          "specificity": 0.688,
+          "f1_pneumonia": 0.9093,
+          "f1_macro": 0.8582,
+          "roc_auc": 0.9721,
+          "pr_auc": 0.9828,
+          "log_loss": 0.3974,
+          "brier_score": 0.0929,
+          "fn_per_100": 0.64,
+          "fp_per_100": 11.7,
+          "fn_per_1000": 6.4,
+          "fp_per_1000": 117.0
+        },
+        "bootstrap_ci_95_standard": {
+          "roc_auc": {
+            "mean": 0.9722,
+            "ci_low": 0.9613,
+            "ci_high": 0.9821
+          },
+          "recall_sensitivity": {
+            "mean": 0.9871,
+            "ci_low": 0.9744,
+            "ci_high": 0.9974
+          },
+          "specificity": {
+            "mean": 0.7261,
+            "ci_low": 0.6667,
+            "ci_high": 0.7778
+          },
+          "f1_macro": {
+            "mean": 0.8742,
+            "ci_low": 0.8459,
+            "ci_high": 0.9005
+          }
+        },
+        "bootstrap_ci_95_clinical": {
+          "roc_auc": {
+            "mean": 0.9722,
+            "ci_low": 0.9613,
+            "ci_high": 0.9821
+          },
+          "recall_sensitivity": {
+            "mean": 0.9897,
+            "ci_low": 0.9795,
+            "ci_high": 0.9974
+          },
+          "specificity": {
+            "mean": 0.6883,
+            "ci_low": 0.6325,
+            "ci_high": 0.7436
+          },
+          "f1_macro": {
+            "mean": 0.8581,
+            "ci_low": 0.8276,
+            "ci_high": 0.8841
+          }
+        }
+      }
+    }
+  },
+  "winner": {
+    "architecture": "efficientnetb0",
+    "stage": "stage2",
+    "composite_score": 0.9597,
+    "clinical_threshold": 0.36,
+    "subgroup_analysis_test": {
+      "BACTERIA": {
+        "n_test": 242,
+        "recall_std_050": 0.9835,
+        "fn_std_050": 4,
+        "recall_clinical": 0.9835,
+        "fn_clinical": 4,
+        "mean_prob": 0.9738
+      },
+      "VIRUS": {
+        "n_test": 148,
+        "recall_std_050": 0.9932,
+        "fn_std_050": 1,
+        "recall_clinical": 1.0,
+        "fn_clinical": 0,
+        "mean_prob": 0.9749
+      }
+    },
+    "selection_rationale": "Puntuación compuesta clínica: 0.30*ROC-AUC + 0.25*PR-AUC + 0.25*Recall_clínico + 0.20*F1_macro (verificando también calibración y eficiencia)."
+  }
+}

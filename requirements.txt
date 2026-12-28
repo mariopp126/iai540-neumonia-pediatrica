@@ -1,0 +1,38 @@
+# Dependencias del proyecto IAI 540 - Clasificacion de neumonia pediatrica
+# Probado/orientado a Python 3.10-3.12 (Local CPU o Google Colab GPU T4)
+
+tensorflow>=2.16.0
+keras>=3.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+scikit-learn>=1.4.0
+scikit-image>=0.22.0
+pillow>=10.0.0
+opencv-python-headless>=4.9.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+lime>=0.2.0.1
+
+# Exportacion interoperable y benchmark
+tf2onnx>=1.16.0
+onnx>=1.16.0
+onnxruntime>=1.17.0
+# Opcional para medicion energetica en hardware compatible:
+# codecarbon>=2.4.0
+
+# API de prototipo / despliegue
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+httpx>=0.27.0
+
+# Generacion de informes academicos
+python-docx>=1.1.0
+pypdf>=4.0.0
+pymupdf>=1.24.0
+
+# Utilidades
+psutil>=5.9.0
+nbformat>=5.10.0
+kaggle>=1.6.0

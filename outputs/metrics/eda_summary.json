@@ -1,0 +1,69 @@
+{
+  "total_images": 5856,
+  "corrupt_images_count": 0,
+  "corrupt_images": [],
+  "nan_images_count": 0,
+  "orig_split_counts": {
+    "test": {
+      "NORMAL": 234,
+      "PNEUMONIA": 390
+    },
+    "train": {
+      "NORMAL": 1341,
+      "PNEUMONIA": 3875
+    },
+    "val": {
+      "NORMAL": 8,
+      "PNEUMONIA": 8
+    }
+  },
+  "subtype_counts": {
+    "test": {
+      "BACTERIA": 242,
+      "NORMAL": 234,
+      "VIRUS": 148
+    },
+    "train": {
+      "BACTERIA": 2530,
+      "NORMAL": 1341,
+      "VIRUS": 1345
+    },
+    "val": {
+      "BACTERIA": 8,
+      "NORMAL": 8,
+      "VIRUS": 0
+    }
+  },
+  "color_mode_counts": {
+    "L": 5573,
+    "RGB": 283
+  },
+  "dimensions": {
+    "width_min": 384,
+    "width_median": 1281.0,
+    "width_max": 2916,
+    "height_min": 127,
+    "height_median": 888.0,
+    "height_max": 2713,
+    "aspect_ratio_min": 0.8354,
+    "aspect_ratio_median": 1.4158499999999998,
+    "aspect_ratio_max": 3.3788
+  },
+  "pixel_intensity": {
+    "global_min": 0.0,
+    "global_max": 255.0,
+    "mean_of_means": 122.79,
+    "std_of_means": 18.39
+  },
+  "duplicates_audit": {
+    "exact_md5_extra_copies": 32,
+    "exact_md5_groups": 30,
+    "cross_split_or_label_md5_groups": 0,
+    "cross_split_details_sample": [],
+    "near_dup_dhash_extra_copies": 1212
+  },
+  "patient_id_audit": {
+    "pneumonia_unique_patients": 1674,
+    "pneumonia_missing_patient_id": 0
+  }
+}
